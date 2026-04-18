@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@300;400;700&family=Playfair+Display:ital,wght@0,300..900;1,300..900&family=Manrope:wght@300;400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Noto Serif KR", "Playfair Display", serif;
+  --font-display: "Playfair Display", serif;
+  --font-sans: "Manrope", sans-serif;
+
+  --color-primary: #4e653b;
+  --color-on-primary: #ffffff;
+  --color-secondary: #685d4c;
+  --color-tertiary: #7f534d;
+  --color-tertiary-container: #c9948c;
+  --color-on-tertiary-container: #532d28;
+  --color-background: #fbf9f4;
+  --color-surface: #fbf9f4;
+  --color-surface-container: #f0eee9;
+  --color-surface-container-low: #f5f3ee;
+  --color-surface-container-high: #eae8e3;
+  --color-surface-container-highest: #e4e2dd;
+  --color-on-surface: #1b1c19;
+  --color-outline-variant: #c4c8bb;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-on-surface font-sans;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
