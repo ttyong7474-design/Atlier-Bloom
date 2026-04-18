@@ -95,7 +95,7 @@ const BrandStory = () => {
         className="space-y-6 md:space-y-8"
       >
         <span className="text-primary font-bold tracking-widest uppercase text-sm block">우리의 철학</span>
-        <h2 className="text-4xl md:text-5xl font-serif leading-tight">자연의 섬세함을 담아, <br />진심을 전하는 예술이 됩니다.</h2>
+        <h2 className="text-3xl md:text-4xl font-serif leading-tight tracking-tight">자연의 섬세함을 담아 <br />진심을 전하는 예술이 됩니다. <br /></h2>
         <p className="text-secondary text-lg leading-relaxed max-w-md">
           꽃마루는 단순한 꽃집이 아닌, 자연의 조각을 예술로 승화시키는 보태니컬 아틀리에입니다. 
           우리는 최상급 수입 꽃과 계절의 정취를 담은 소재만을 고집하며, 받는 이의 감성까지 고려한 세심한 큐레이션을 약속합니다.
